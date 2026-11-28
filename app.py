@@ -18,8 +18,8 @@ st.write("Paste a product review. The model (fine-tuned DistilBERT) predicts whe
          "**Genuine** (written by a human) or **Fake** (computer-generated).")
 
 examples = {
-    "Example 1 (generic praise)": "Great product, works as described. Very happy with my purchase. Highly recommend to everyone!",
-    "Example 2 (detailed human style)": "I bought this for my son's birthday but the zipper broke after two weeks. Customer service replaced it, though, and the new one has been fine so far.",
+    "Example 1 (short review)": "Great product, works as described. Very happy with my purchase. Highly recommend to everyone!",
+    "Example 2 (detailed review)": "I bought this for my son's birthday but the zipper broke after two weeks. Customer service replaced it, though, and the new one has been fine so far.",
 }
 choice = st.selectbox("Try an example (optional)", ["-- write my own --"] + list(examples.keys()))
 default_text = examples.get(choice, "")
